@@ -6,10 +6,21 @@ build-backend = "setuptools.build_meta"
 name = "doc-mcp-server"
 version = "0.2.0"
 description = "MCP server for document processing: PDF generation, extraction, and text conversion"
-authors = [{name = "Alex Chen"}]
-license = {text = "MIT"}
+authors = [{name = "Cee Yang"}]
+license = "MIT"
 readme = "README.md"
 requires-python = ">=3.10"
+keywords = ["mcp", "pdf", "document", "markdown", "model-context-protocol"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Office Suites",
+    "Topic :: Text Processing :: Markup :: Markdown",
+]
 dependencies = [
     "fpdf2>=2.8",
     "pymupdf>=1.24",
@@ -20,4 +31,6 @@ dependencies = [
 doc-mcp-server = "doc_mcp_server:main"
 
 [project.urls]
-Homepage = "https://github.com/alexchen/doc-mcp-server"
+Homepage = "https://github.com/ceeyang-ai/doc-mcp-server"
+Source = "https://github.com/ceeyang-ai/doc-mcp-server"
+BugTracker = "https://github.com/ceeyang-ai/doc-mcp-server/issues"
