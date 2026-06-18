@@ -1,1 +1,5 @@
-__pycache__/\n*.egg-info/\ndist/\n.venv/
+__pycache__/
+*.egg-info/
+dist/
+.venv/
+*.pyc
