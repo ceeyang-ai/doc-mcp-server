@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-mcp-server"
+version = "0.2.0"
+description = "MCP server for document processing: PDF generation, extraction, and text conversion"
+authors = [{name = "Alex Chen"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fpdf2>=2.8",
+    "pymupdf>=1.24",
+    "mcp>=1.0"
+]
+
+[project.scripts]
+doc-mcp-server = "doc_mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/alexchen/doc-mcp-server"
