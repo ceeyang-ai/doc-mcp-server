@@ -1,7 +1,9 @@
 # Doc MCP Server 📄
 
 [![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green.svg?style=flat-square)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/ceeyang-ai/doc-mcp-server?style=flat-square)](https://github.com/ceeyang-ai/doc-mcp-server)
+[![MCP](https://img.shields.io/badge/MCP%20Server-5e81ac?style=flat-square)](https://github.com/ceeyang-ai/doc-mcp-server)
 [![GitHub](https://img.shields.io/badge/GitHub-ceeyang--ai/doc--mcp--server-black?logo=github)](https://github.com/ceeyang-ai/doc-mcp-server)
 
 A **Model Context Protocol (MCP)** server for document processing — PDF generation with Markdown rendering, text extraction, merging, and web-to-PDF conversion.
